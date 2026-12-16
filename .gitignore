@@ -1,0 +1,4 @@
+/full-project.zip
+.env
+__pycache__/
+.databricks/
